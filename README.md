@@ -1,0 +1,5 @@
+![](https://img.shields.io/badge/entry-blue)
+![](https://img.shields.io/badge/score-1M-green)
+![](https://img.shields.io/badge/node-22-black)
+[make.fun bounty](https://make.fun/competitions/tiny-spreadsheet-01-run-20261201)
+Ref: [muse-spark-lab](https://make.fun/?ref=01wh7qnm)
